@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "be.giginatorr.kleurenwiezen",
+        "sha256_cert_fingerprints": ["F5:D8:E8:84:30:CC:E0:43:93:B1:CB:E4:7D:51:70:CF:60:66:11:50:03:D9:6F:5B:63:9D:2D:71:22:C7:57:C0"]
+      }
+    }]
